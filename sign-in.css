@@ -1,0 +1,119 @@
+*{
+  box-sizing: border-box;
+}
+
+.container{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.container-1{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  border: solid 2px black;
+  border-radius: 10px;
+  background: url('images.jpeg');
+  padding: 30px;
+  color: white;
+  animation: modal .8s linear;
+}
+
+.logo{
+  text-transform: uppercase;
+  font-size: 2.5rem;
+}
+
+.user, .pass{
+  outline:none;
+  border: solid 2px white;
+  background: none;
+  color: white;
+  padding: 10px;
+  border-radius: 10px;
+  transition: 0.8s linear;
+}
+
+::placeholder{
+  color: white;
+  opacity: 1;
+}
+
+input:hover{
+  border: solid aqua 2px;
+}
+
+.btn{
+  padding: 15px;
+  border: solid white 2px;
+  margin: 10px;
+  border-radius: 10px;
+  color: white;
+  background: none;
+  transition: 0.5s linear;
+}
+
+.btn:hover{
+  background: white;
+  color: black;
+}
+
+.modal-container{
+  display: none;
+  justify-content: center;
+  align-self: center;
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 0;
+  bottom: 0;
+  z-index: 1000;
+  animation: modal .8s ease;
+}
+
+.modal{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: solid 2px black;
+  padding: 30px;
+  flex-direction: column;
+  border-radius: 10px;
+  color: white;
+  background: url('images.jpeg');
+}
+
+.btn-2{
+  padding: 15px;
+  border: solid 2px white;
+  border-radius: 10px;
+  background: none;
+  color: white;
+  transition: 0.8s;
+}
+
+.btn-2:hover{
+  background: white;
+  color: black;
+}
+
+
+@keyframes modal {
+    from {
+        transform: translateY(-200px);
+        opacity: 0;
+    }
+    
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+
+.username, .password{
+    font-weight: bold;
+}

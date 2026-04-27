@@ -1,0 +1,87 @@
+*{
+  box-sizing: border-box;
+}
+
+.container{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  animation: modal .8s linear;
+}
+
+.container-1{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  border: solid 2px black;
+  border-radius: 10px;
+  background: url('images.jpeg');
+  padding: 30px;
+  color: white;
+}
+
+.logo{
+  text-transform: uppercase;
+  font-size: 2.5rem;
+}
+
+.user, .pass{
+  outline:none;
+  border: solid 2px white;
+  background: none;
+  color: white;
+  padding: 10px;
+  border-radius: 10px;
+  transition: 0.8s linear;
+}
+
+::placeholder{
+  color: white;
+  opacity: 1;
+}
+
+input:hover{
+  border: solid aqua 2px;
+}
+
+.btn{
+  padding: 15px;
+  border: solid white 2px;
+  margin: 10px;
+  border-radius: 10px;
+  color: white;
+  background: none;
+  transition: 0.5s linear;
+}
+
+.btn:hover{
+  background: white;
+  color: black;
+}
+
+@keyframes modal {
+    from {
+        transform: translateY(-200px);
+        opacity: 0;
+    }
+    
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+
+@keyframes modal {
+    from {
+        transform: translateY(-200px);
+        opacity: 0;
+    }
+    
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
